@@ -1,0 +1,40 @@
+{
+    "core": {
+        "goal":{
+            "_comment": [
+                "Using 'goal' as the name of an option let you override some of the generated goal parameters"
+            ],
+            "display_name": "Ending",
+            "description": "Which boss counts as your end goal. Options: Salmonarch, Lord Saltimatum.",
+            "hidden": false
+        },
+        "death_link": {
+            "default": false
+        },
+        "filler_traps": {
+            "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
+            "values": {
+                "recommended": 20
+            }
+        }
+    },
+    "user": {
+        "include_spicy_stages": {
+            "type": "Choice",
+            "display_name":"Include Spicy stages",
+            "description":[
+                "Whether to include Spicy stages as locations.",
+                "none: do not include Spicy stages",
+                "spicy: include Spicy stages, but not Super Spicy stages",
+                "super_spicy: include all Spicy stages"
+            ],
+            "values": {
+                "none":0,
+                "spicy":1,
+                "super_spicy":2
+            },
+            "default":1,
+            "allow_custom_value":false
+        }
+    }
+}

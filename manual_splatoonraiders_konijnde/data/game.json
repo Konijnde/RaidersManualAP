@@ -1,0 +1,35 @@
+{
+  "game": "SplatoonRaiders",
+  "creator": "Konijnde",
+  "filler_item_name": "Spirhalite Shard",
+  "starting_items": [
+    {
+      "items": ["Progressive Weapon Rarity"],
+      "random":1
+    },
+    {
+      "items": ["Progressive Gadget Part Rarity"],
+      "random":1
+    },
+    {
+      "items": ["Shiver","Frye","Big Man"],
+      "random": 1
+    },
+    {
+      "items": ["Progressive Speed Tank","Progressive Power Tank","Progressive Tactical Tank"],
+      "random": 1
+    },
+    {
+      "if_previous_item": "Progressive Speed Tank",
+      "items": ["Blast Boot"]
+    },
+    {
+      "if_previous_item": "Progressive Power Tank",
+      "items": ["Splatchet"]
+    },
+    {
+      "if_previous_item": "Progressive Tactical Tank",
+      "items": ["Shot Pot"]
+    }
+  ]
+}

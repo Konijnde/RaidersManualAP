@@ -1,0 +1,105 @@
+{
+  "Erpp Island": {
+    "starting": true,
+    "connects_to": [
+      "Puos Island"
+    ],
+    "requires": ""
+  },
+  "Puos Island": {
+    "connects_to": [
+      "Spata Island"
+    ],
+    "requires": ""
+  },
+  "Spata Island": {
+    "connects_to": [
+      "Izakaya Island"
+    ],
+    "requires": "|Chowda complete|"
+  },
+  "Izakaya Island": {
+    "connects_to": [
+      "Ferdi Island"
+    ],
+    "requires": "|Alphreydo complete|"
+  },
+  "Ferdi Island": {
+    "connects_to": [
+      "Gildred Island",
+      "Spicy Stages 1"
+    ],
+    "requires": "|Bowtlode complete|"
+  },
+  "Gildred Island": {
+    "connects_to": [
+      "Trattoria Island"
+    ],
+    "requires": "|Unnyarang complete|"
+  },
+  "Trattoria Island": {
+    "connects_to": [
+      "Zeefer Island"
+    ],
+    "requires": "|Gjoza complete|"
+  },
+  "Zeefer Island": {
+    "connects_to": [
+      "Hissu Island",
+      "Spicy Stages 2"
+    ],
+    "requires": "|Stonuvan complete|"
+  },
+  "Hissu Island": {
+    "connects_to": [
+      "Dretess Island"
+    ],
+    "requires": "|Minchup complete|"
+  },
+  "Dretess Island": {
+    "connects_to": [
+      "Glacerie Island"
+    ],
+    "requires": "|Quekub complete|"
+  },
+  "Glacerie Island": {
+    "connects_to": [
+      "Great Salmon Mess Hall"
+    ],
+    "requires": "|Frewtert complete|"
+  },
+  "Great Salmon Mess Hall": {
+    "connects_to": [
+      "Hidden Ruins",
+      "Spicy Stages 3",
+      "Super Spicy Stages"
+    ],
+    "requires": "|Coohla complete|"
+  },
+  "Hidden Ruins": {
+    "connects_to": [
+      "Bottomless Buffet"
+    ],
+    "requires": ""
+  },
+  "Bottomless Buffet": {
+    "connects_to": [],
+    "requires": "|Hidden Ruins complete|"
+  },
+  "Spicy Stages 1": {
+    "connects_to": [],
+    "requires": "|Progressive Spice:1|"
+  },
+  "Spicy Stages 2": {
+    "connects_to": [],
+    "requires": "|Progressive Spice:1|"
+  },
+  "Spicy Stages 3": {
+    "connects_to": [],
+    "requires": "|Progressive Spice:1|"
+  },
+  "Super Spicy Stages": {
+    "connects_to": [],
+    "requires": "|Progressive Spice:2|"
+  }
+}

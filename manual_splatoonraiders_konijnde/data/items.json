@@ -1,0 +1,246 @@
+[
+    {
+      "count": 4,
+      "name": "Progressive Limiter Release",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Speed Tank",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Power Tank",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Tactical Tank",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 5,
+      "name": "Progressive Weapon Rarity",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 5,
+      "name": "Progressive Gadget Part Rarity",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 10,
+      "name": "Progressive Radar",
+      "category": [
+        "Stages"
+      ],
+      "progression": true
+    },
+    {
+      "count": 12,
+      "name": "Progressive Buffet Floors",
+      "category": [
+        "Stages",
+        "Postgame"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Blast Boot",
+      "category": [
+        "Gadgets",
+        "Speed Tank Gadgets",
+        "Early Speed Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Booyarang",
+      "category": [
+        "Gadgets",
+        "Speed Tank Gadgets",
+        "Early Speed Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Dash Bomb",
+      "category": [
+        "Gadgets",
+        "Speed Tank Gadgets",
+        "Early Speed Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Jump Bomb",
+      "category": [
+        "Gadgets",
+        "Speed Tank Gadgets",
+        "Early Speed Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flywire",
+      "category": [
+        "Gadgets",
+        "Speed Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Splatchet",
+      "category": [
+        "Gadgets",
+        "Power Tank Gadgets",
+        "Early Power Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Spinwheel",
+      "category": [
+        "Gadgets",
+        "Power Tank Gadgets",
+        "Early Power Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Splatellites",
+      "category": [
+        "Gadgets",
+        "Power Tank Gadgets",
+        "Early Power Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Meteor Mitt",
+      "category": [
+        "Gadgets",
+        "Power Tank Gadgets",
+        "Early Power Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Shellacker",
+      "category": [
+        "Gadgets",
+        "Power Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Shot Pot",
+      "category": [
+        "Gadgets",
+        "Tactical Tank Gadgets",
+        "Early Tactical Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bombloons",
+      "category": [
+        "Gadgets",
+        "Tactical Tank Gadgets",
+        "Early Tactical Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Hi-Fiver",
+      "category": [
+        "Gadgets",
+        "Tactical Tank Gadgets",
+        "Early Tactical Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tether Wail",
+      "category": [
+        "Gadgets",
+        "Tactical Tank Gadgets",
+        "Early Tactical Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Torqscrew",
+      "category": [
+        "Gadgets",
+        "Tactical Tank Gadgets"
+      ],
+      "progression": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Spice",
+      "category": [
+        "Stages"
+      ],
+      "progression": true
+    },
+    {
+      "count":1,
+      "name": "Shiver",
+      "category": [
+        "Showstoppers"
+      ],
+      "progression": true
+    },
+    {
+      "count":1,
+      "name": "Frye",
+      "category": [
+        "Showstoppers"
+      ],
+      "progression": true
+    },
+    {
+      "count":1,
+      "name": "Big Man",
+      "category": [
+        "Showstoppers"
+      ],
+      "progression": true
+    }
+]

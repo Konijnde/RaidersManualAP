@@ -1,0 +1,29 @@
+{
+    "Speed Tank Gadgets": {
+        "hidden":true
+    },
+    "Power Tank Gadgets": {
+        "hidden":true
+    },
+    "Tactical Tank Gadgets": {
+        "hidden":true
+    },
+    "Early Speed Tank Gadgets": {
+        "hidden":true
+    },
+    "Early Power Tank Gadgets": {
+        "hidden":true
+    },
+    "Early Tactical Tank Gadgets": {
+        "hidden":true
+    },
+    "Spicy Stages": {
+        "hidden":true
+    },
+    "Super Spicy Stages": {
+        "hidden":true
+    },
+    "Postgame": {
+        "hidden":true
+    }
+}
